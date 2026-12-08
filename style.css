@@ -1,0 +1,697 @@
+/* ================================
+   RESET
+================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.7;
+    color: #26352e;
+    background: #f8faf9;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ================================
+   CONTAINER
+================================ */
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+
+/* ================================
+   NAVBAR
+================================ */
+
+header {
+    background: white;
+    border-bottom: 1px solid #e2e8e4;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+
+    /* FLEXBOX */
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    min-height: 80px;
+
+    gap: 30px;
+}
+
+
+/* LOGO */
+
+.logo h1 {
+    color: #176b4d;
+    font-size: 26px;
+}
+
+.logo p {
+    color: #777;
+    font-size: 12px;
+}
+
+
+/* MENU */
+
+nav ul {
+
+    list-style: none;
+
+    /* FLEXBOX */
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+nav a {
+    color: #34443b;
+
+    font-weight: bold;
+
+    padding: 10px 16px;
+
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: #176b4d;
+    color: white;
+}
+
+
+/* ================================
+   HERO
+================================ */
+
+.hero {
+    padding: 80px 0;
+
+    background:
+        linear-gradient(
+            135deg,
+            #eaf5ef,
+            #ffffff
+        );
+}
+
+.hero-content {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 60px;
+}
+
+.label {
+    color: #8a579c;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    color: #14583f;
+
+    font-size: 44px;
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+
+.hero-text > p:not(.label) {
+    color: #65736b;
+
+    margin-bottom: 25px;
+}
+
+.hero-image img {
+    height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+
+    box-shadow:
+        0 20px 40px
+        rgba(0, 0, 0, 0.12);
+}
+
+
+/* ================================
+   BUTTON
+================================ */
+
+.btn {
+    display: inline-block;
+
+    background: #176b4d;
+
+    color: white;
+
+    padding: 12px 22px;
+
+    border-radius: 8px;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #8a579c;
+
+    transform: translateY(-2px);
+}
+
+
+/* ================================
+   ABOUT
+================================ */
+
+.about {
+    padding: 75px 0;
+
+    background: white;
+
+    text-align: center;
+}
+
+.about h2,
+.gallery h2,
+.services h2,
+.history h2,
+.location h2,
+.information h2 {
+    color: #14583f;
+
+    font-size: 32px;
+
+    margin-bottom: 18px;
+}
+
+.about p {
+    max-width: 800px;
+
+    margin: 0 auto 15px;
+
+    color: #65736b;
+}
+
+
+/* ================================
+   GALERI
+   CSS GRID 3 KOLOM
+================================ */
+
+.gallery {
+    padding: 75px 0;
+
+    background: #f8faf9;
+}
+
+
+/* CSS GRID */
+
+.gallery-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+
+    margin-top: 35px;
+}
+
+
+.card {
+    background: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    border: 1px solid #e1e8e4;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 30px
+        rgba(0, 0, 0, 0.08);
+}
+
+
+.card img {
+    height: 220px;
+
+    object-fit: cover;
+}
+
+
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    color: #176b4d;
+
+    margin-bottom: 8px;
+}
+
+.card-content p {
+    color: #69756f;
+
+    font-size: 14px;
+}
+
+
+/* ================================
+   SERVICES
+================================ */
+
+.services {
+    padding: 75px 0;
+
+    background: #edf6f1;
+}
+
+
+/* CSS GRID 3 KOLOM */
+
+.service-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 22px;
+
+    margin-top: 35px;
+}
+
+
+.service {
+    background: white;
+
+    padding: 28px;
+
+    border-radius: 15px;
+
+    border: 1px solid #dce7e1;
+
+    transition: 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-4px);
+
+    border-color: #8a579c;
+}
+
+.service span {
+    font-size: 32px;
+
+    display: block;
+
+    margin-bottom: 10px;
+}
+
+.service h3 {
+    color: #176b4d;
+
+    margin-bottom: 8px;
+}
+
+.service p {
+    color: #68756f;
+
+    font-size: 14px;
+}
+
+
+/* ================================
+   INFORMATION
+================================ */
+
+.information {
+    padding: 75px 0;
+
+    background: white;
+}
+
+.info-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1.3fr 0.7fr;
+
+    gap: 50px;
+
+    align-items: center;
+}
+
+.information p {
+    color: #5f6d65;
+
+    margin-bottom: 10px;
+}
+
+.contact {
+    background: #f4edf7;
+
+    padding: 30px;
+
+    border-radius: 18px;
+}
+
+.contact h3 {
+    color: #704281;
+
+    margin-bottom: 15px;
+}
+
+.contact a:not(.btn) {
+    color: #176b4d;
+
+    font-weight: bold;
+}
+
+
+/* ================================
+   PAGE TITLE
+================================ */
+
+.page-title {
+    padding: 70px 0;
+
+    background: #edf6f1;
+}
+
+.page-title h2 {
+    max-width: 800px;
+
+    color: #14583f;
+
+    font-size: 40px;
+
+    line-height: 1.2;
+
+    margin-bottom: 15px;
+}
+
+.page-title p:last-child {
+    color: #65736b;
+}
+
+
+/* ================================
+   HISTORY
+================================ */
+
+.history {
+    padding: 75px 0;
+
+    background: white;
+}
+
+.two-column {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 55px;
+
+    align-items: center;
+}
+
+.history p {
+    color: #5f6d65;
+
+    margin-bottom: 17px;
+}
+
+.history img {
+    height: 430px;
+
+    object-fit: cover;
+
+    border-radius: 20px;
+}
+
+
+/* ================================
+   LOCATION
+================================ */
+
+.location {
+    padding: 75px 0;
+
+    background: white;
+}
+
+.location p {
+    color: #5f6d65;
+
+    margin-bottom: 17px;
+}
+
+.location a {
+    color: #176b4d;
+
+    font-weight: bold;
+}
+
+.location-card {
+    background: #edf6f1;
+
+    padding: 20px;
+
+    border-radius: 20px;
+}
+
+.location-card img {
+    height: 280px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    margin-bottom: 18px;
+}
+
+.location-card h3 {
+    color: #176b4d;
+
+    margin-bottom: 5px;
+}
+
+.location-card p {
+    margin-bottom: 0;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+footer {
+    background: #123f30;
+
+    color: #dcebe4;
+
+    text-align: center;
+
+    padding: 30px 0;
+}
+
+footer p {
+    font-size: 13px;
+
+    margin: 4px;
+}
+
+
+/* ================================
+   TABLET
+================================ */
+
+@media (max-width: 800px) {
+
+    .navbar {
+
+        flex-direction: column;
+
+        padding: 18px 0;
+
+    }
+
+    nav ul {
+
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+    }
+
+    .hero-content,
+    .two-column,
+    .info-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .hero h2 {
+
+        font-size: 36px;
+
+    }
+
+    .hero-image img {
+
+        height: 320px;
+
+    }
+
+    .gallery-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+    .service-grid {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 550px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    nav a {
+        padding: 8px 10px;
+
+        font-size: 13px;
+    }
+
+    .hero {
+        padding: 50px 0;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero-image img {
+        height: 250px;
+    }
+
+    .about,
+    .gallery,
+    .services,
+    .information,
+    .history,
+    .location {
+        padding: 55px 0;
+    }
+
+    .about h2,
+    .gallery h2,
+    .services h2,
+    .history h2,
+    .location h2,
+    .information h2 {
+        font-size: 27px;
+    }
+
+
+    /* GALERI MENJADI 1 KOLOM */
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    /* LAYANAN MENJADI 1 KOLOM */
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .page-title h2 {
+        font-size: 30px;
+    }
+
+    .history img {
+        height: 300px;
+    }
+
+}
